@@ -7,3 +7,4 @@ From the code end, it's pretty simple: crawl through the file, pull and massage 
 
 Project specifications were developed by Marcella Lees, and the script was written by Max Bremer. Testing and refinement was done jointly.
 
+Project Scope and Needs document: https://drive.google.com/file/d/1tUhKlHbavRn-vDm4Efa90eZhA9RoAhkU/view?usp=sharing
